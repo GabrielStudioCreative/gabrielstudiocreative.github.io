@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>GABRIEL Studio · sign-in</title>
+<style>body{font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;max-width:680px;margin:60px auto;padding:0 22px;background:#F2F1E8;color:#263D30}</style>
+</head>
+<body>
+<h1>GABRIEL Studio</h1>
+<p id="msg">Returning to GABRIEL Studio on your own computer…</p>
+<script>
+// Meta sends the one-time sign-in answer here (an https address is required). This page keeps nothing and sends it
+// to nobody: it only hands it to GABRIEL Studio running on the same computer (127.0.0.1), which completes the sign-in.
+(function () {
+  var q = new URLSearchParams(location.search), out = new URLSearchParams();
+  ["code", "state", "error", "error_reason", "error_description"].forEach(function (k) { if (q.has(k)) out.set(k, q.get(k)); });
+  if (!out.has("state")) { document.getElementById("msg").textContent = "This page is only used during the GABRIEL Studio sign-in."; return; }
+  history.replaceState(null, "", location.pathname);
+  location.replace("http://127.0.0.1:8790/meta_callback?" + out.toString());
+})();
+</script>
+</body>
+</html>

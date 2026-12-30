@@ -14,7 +14,7 @@
 <p><small>Last updated: 25 December 2026</small></p>
 
 <h2>Who uses this app</h2>
-<p>GABRIEL Studio is a private tool used only by the musician Gabriel Carcamo (GABRIEL) to manage and publish his own videos on his own YouTube channel.
+<p>GABRIEL Studio is a private tool used only by the musician Gabriel Carcamo (GABRIEL) to manage and publish his own videos on his own YouTube channel, Instagram professional account and Facebook Page.
 It is not offered to the public, and no other person's account or data is used.</p>
 
 <h2>What data it accesses</h2>
@@ -24,25 +24,36 @@ It is not offered to the public, and no other person's account or data is used.<
   <li>read his own channel's name, video list, privacy status and basic statistics such as views, to check uploads (permission: <i>youtube.readonly</i>).</li>
 </ul>
 <p>It does not access contacts, email, comments of other users, or any other Google data.</p>
-
-<h2>How the data is stored</h2>
+<p>With Gabriel's permission, given through Facebook Login, the app uses the Instagram and Facebook APIs (Meta) to:</p>
 <ul>
-  <li>The sign-in permission (OAuth token) is stored only in the secure password storage of Gabriel's own computer. It is never written to files, shared folders or logs.</li>
-  <li>Information about his own videos (titles, dates, privacy status, statistics) is kept on his own computer to plan and check publications.</li>
-  <li>No data is sold, shared with third parties, used for advertising, or used to train AI models.</li>
+  <li>find his own Facebook Page and the Instagram professional account linked to it (permissions: <i>pages_show_list</i>, <i>instagram_basic</i>);</li>
+  <li>publish posts Gabriel has approved to that Instagram account and Facebook Page (permissions: <i>instagram_content_publish</i>, <i>pages_manage_posts</i>);</li>
+  <li>read his own posts and their basic engagement, such as likes, to check that they were published (permission: <i>pages_read_engagement</i>).</li>
+</ul>
+<p>It does not read private messages, friends lists or other people's profiles.</p>
+
+<h2>Where the data is kept, and who sees it</h2>
+<ul>
+  <li>The sign-in permissions (Google and Meta access tokens) are stored only in the secure password storage of Gabriel's own computer. They are never written to files, shared folders, spreadsheets or logs, and no AI assistant ever sees them.</li>
+  <li>Information about his own videos and posts (titles, captions, dates, privacy status, links and statistics) is kept on his own computer, and copies are kept in his own Google Drive (a planning spreadsheet and a statistics file) so he can plan his releases.</li>
+  <li>Gabriel uses AI assistants he has chosen himself (Claude by Anthropic and ChatGPT by OpenAI) to help him write captions and plan releases. They can read that information, only to help him.</li>
+  <li>The data is not sold, not shared with anyone else, and not used for advertising.</li>
 </ul>
 
-<h2>How long it is kept, and how to remove it</h2>
-<p>The data is kept as long as Gabriel uses the app. The permission can be withdrawn at any time at
-<a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>, which stops all access immediately.
-Stored information can be deleted on request by writing to the contact address below.</p>
+<h2 id="delete">How long it is kept, and how to delete it</h2>
+<p>The data is kept as long as Gabriel uses the app. Access can be withdrawn at any time, which stops it immediately:</p>
+<ul>
+  <li>Google and YouTube: <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>;</li>
+  <li>Instagram and Facebook: Facebook Settings, then <i>Apps and websites</i>, then remove GABRIEL Studio.</li>
+</ul>
+<p>To have all stored information deleted, write to the contact address below. It will be deleted within 30 days, and the deletion confirmed by email.</p>
 
-<h2>YouTube and Google</h2>
+<h2>YouTube, Google and Meta</h2>
 <p>This app uses YouTube API Services. See the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> and the
-<a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+<a href="https://policies.google.com/privacy">Google Privacy Policy</a>. Instagram and Facebook data is also subject to the <a href="https://www.facebook.com/privacy/policy">Meta Privacy Policy</a>.</p>
 
 <h2>Contact</h2>
 <p><a href="mailto:vibrationsofgabriel@gmail.com">vibrationsofgabriel@gmail.com</a></p>
-<p><a href="index.html">GABRIEL Studio</a></p>
+<p><a href="index.html">GABRIEL Studio</a> · <a href="terms.html">Terms of use</a></p>
 </body>
 </html>
